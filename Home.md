@@ -10,7 +10,6 @@ hae**dal** + psy**cho** = DAL-CHO
 
 </div>
 
-<br><br>
 
 ## Team_Notion
 
