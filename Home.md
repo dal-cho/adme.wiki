@@ -1,7 +1,7 @@
 # 🖐🏻 DAL-CHO
 hae**dal** + psy**cho** = DAL-CHO   
 
-<img src = https://github.com/dal-cho/adme/assets/74857364/4a95af15-6e91-4ab2-ac8b-394897b6c8fb width="20%">  
+<img src = https://github.com/dal-cho/adme/assets/74857364/4a95af15-6e91-4ab2-ac8b-394897b6c8fb width="30%">  
 
 
 <br><br>
