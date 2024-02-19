@@ -1,3 +1,11 @@
+# 🖐🏻 DAL-CHO
+hae**dal** + psy**cho** = DAL-CHO   
+
+<img src = https://github.com/dal-cho/adme/assets/74857364/4a95af15-6e91-4ab2-ac8b-394897b6c8fb width="20%">  
+
+
+<br><br>
+
 ## [ 👉🏻 <img src = https://github.com/dal-cho/adme/assets/74857364/b3a3ad65-e512-4ff4-a148-c910f8259a0e width="8%"> 👈🏻](https://great-psycho.notion.site/great-psycho/ADME-5606347b951b41be90020703974d20bb) Team_Notion  
 
 **미리보기**
