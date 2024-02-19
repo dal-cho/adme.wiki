@@ -6,6 +6,8 @@
 
 hae**dal** + psy**cho** = DAL-CHO   
 
+[Haedal-uni](https://github.com/haedal-uni) , &nbsp; [Great-psycho](https://github.com/great-psycho)
+
 </div>
 
 <br><br>
