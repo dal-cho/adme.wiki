@@ -1,9 +1,12 @@
 # 🖐🏻 DAL-CHO
-hae**dal** + psy**cho** = DAL-CHO   
-![image](https://github.com/dal-cho/adme/assets/74857364/e5326801-452b-4d69-8872-c5929c6ec9ec)
 
-<img src = https://github.com/dal-cho/adme/assets/74857364/4a95af15-6e91-4ab2-ac8b-394897b6c8fb width="30%">  
+<div align=center>
+    <img src = https://github.com/dal-cho/adme/assets/74857364/4a95af15-6e91-4ab2-ac8b-394897b6c8fb width="30%">  
 
+    hae**dal** + psy**cho** = DAL-CHO   
+    ![image](https://github.com/dal-cho/adme/assets/74857364/e5326801-452b-4d69-8872-c5929c6ec9ec)
+
+</div>
 
 <br><br>
 
