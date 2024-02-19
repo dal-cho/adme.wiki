@@ -1,5 +1,6 @@
 ## [ 👉🏻 <img src = https://github.com/dal-cho/adme/assets/74857364/b3a3ad65-e512-4ff4-a148-c910f8259a0e width="8%"> 👈🏻](https://great-psycho.notion.site/great-psycho/ADME-5606347b951b41be90020703974d20bb) Team_Notion  
 
+**미리보기**
 
 <img src = https://github.com/dal-cho/adme/assets/74857364/fa6405c2-55a5-4583-ad05-0dfdd800aa7c width="47%">  
 
