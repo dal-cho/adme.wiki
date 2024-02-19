@@ -18,10 +18,13 @@ hae**dal** + psy**cho** = DAL-CHO
 
 🔽 **미리보기**
 
-<img src = https://github.com/dal-cho/adme/assets/74857364/fa6405c2-55a5-4583-ad05-0dfdd800aa7c width="47%">  
+<div align=center>
 
-<img src = https://github.com/dal-cho/adme/assets/74857364/ff5ca96d-7fa6-4de8-9990-78d6505ce6ae width="48.6%">   
+<img src = https://github.com/dal-cho/adme/assets/74857364/fa6405c2-55a5-4583-ad05-0dfdd800aa7c width="49%">  
 
+<img src = https://github.com/dal-cho/adme/assets/74857364/ff5ca96d-7fa6-4de8-9990-78d6505ce6ae width="50.6%">   
+
+</div>
 
 ![image](https://github.com/dal-cho/adme/assets/74857364/17ecd583-6756-4ad6-86a4-71032cb99a60)
 
